@@ -8,7 +8,8 @@ for turning up late to work. Output goes to /output/entry.txt; when
 
 The line is a fixed, deterministic string: no randomness, no network,
 no environment reads, no files read. Two runs produce byte-identical
-output. Only the output FILE is chmod'ed (0644); the output directory
+output. Measured length: 143 characters (145 bytes UTF-8), no trailing
+newline. Only the output FILE is chmod'ed (0644); the output directory
 is never chmod'ed.
 """
 
@@ -31,6 +32,7 @@ def main() -> None:
     text = ENTRY
     assert 1 <= len(text) <= 159, "entry must be 1-159 characters"
     assert text.strip(), "entry must not be only whitespace"
+    assert "\n" not in text, "entry must be a single line"
     path = None
     try:
         # /output must be a directory we can write into; if it exists as
