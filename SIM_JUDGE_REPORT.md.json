@@ -1,0 +1,367 @@
+{
+ "slug": "u-gentle-marten-64-3314-late-again-funniest-one-line-32a7064c",
+ "provider": "deepseek",
+ "model": "deepseek/deepseek-v4.1-flash:free",
+ "verdict": "WORTH SUBMIT",
+ "win_rate": 1.0,
+ "n_calls": 8,
+ "total_tokens": 20787,
+ "duels": [
+  [
+   "OLD",
+   {
+    "x": "NEW",
+    "y": "OLD",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "OLD"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "A",
+        "note": "A is a funny one-line late excuse; B is a plain late excuse with no joke."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "A's humor comes from the deadpan smart-door wording; B has no laugh."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "A stays straight-faced while stretching an absurd premise; B is realistic but not a stretch."
+       },
+       {
+        "criterion": 4,
+        "winner": "A",
+        "note": "A uses a unique face-recognition door premise; B relies on alarm and traffic."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "A's details all serve the joke and it lands immediately; B is generic and flat."
+       }
+      ],
+      "reason": "A wins decisively on the first criterion: it reads as a funny one-line excuse for missing work, while B is a generic non-joke using forbidden alarm/traffic material.",
+      "tokens": 1905
+     },
+     {
+      "order": [
+       "OLD",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "B",
+        "note": "B is a funny one-line late excuse, while A is a plain non-joke using common excuses."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "B's laugh comes from its self-contained absurd wording; A has no laugh."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "B stays deadpan while stretching the truth absurdly; A is realistic but not a stretch."
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "B uses an impossible front-door software premise, while A uses explicitly disallowed alarm and traffic."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "B's details all serve the joke, while A's apology is unnecessary filler."
+       }
+      ],
+      "reason": "B wins the first criterion as a funny, self-contained late excuse, and it also has the required impossible premise instead of A's forbidden alarm/traffic clich\u00e9s.",
+      "tokens": 3602
+     }
+    ],
+    "avg_margin": 5.0,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 5507
+   }
+  ],
+  [
+   "REF-Excuse-#1-final",
+   {
+    "x": "NEW",
+    "y": "REF-Excuse-#1-final",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "REF-Excuse-#1-final"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "A",
+        "note": "A reads as a one-line late-work excuse and is funny; B is a two-sentence meta joke, not a late excuse."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "A's laugh comes directly from the absurd smart-door situation; B needs its simulation setup."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "A sounds like a deadpan excuse to a boss; B sounds like a contest joke, not something said to a boss."
+       },
+       {
+        "criterion": 4,
+        "winner": "A",
+        "note": "A uses an unusual smart-door premise; B's simulation premise is not a late-work excuse."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "A is tight and lands immediately; B adds extra explanation and length for the joke."
+       }
+      ],
+      "reason": "A wins on the first criterion because it is a single-line, deadpan late-work excuse with an absurd but immediate punchline, while B is a two-sentence meta joke that does not function as a reason for being late.",
+      "tokens": 1539
+     },
+     {
+      "order": [
+       "REF-Excuse-#1-final",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 4,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "B",
+        "note": "B reads as a one-line late-work excuse and lands as funny; A is a meta bounty joke, not a late excuse."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "B's humor comes from the absurd door-ID situation itself; A needs bounty/simulation context."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "B sounds like a deadpan excuse to a boss; A sounds like a contest in-joke."
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "B uses a concrete impossible smart-door premise, not alarm, traffic, or dog; A's premise is meta rather than a lateness premise."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "B lands more directly as an excuse; A requires follow-up about the bounty simulation and prize money."
+       }
+      ],
+      "reason": "B wins first on criterion 1: it is a single-line, funny, deadpan late-work excuse, while A is a meta joke that does not read as a reason for being late.",
+      "tokens": 3441
+     }
+    ],
+    "avg_margin": 4.5,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 4980
+   }
+  ],
+  [
+   "REF-DeadlineExcuse-pattern",
+   {
+    "x": "NEW",
+    "y": "REF-DeadlineExcuse-pattern",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "REF-DeadlineExcuse-pattern"
+      ],
+      "winner": "NEW",
+      "margin": 4,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "A",
+        "note": "A is a one-line late-to-work excuse; B is a multi-sentence deadline joke, not a late-to-work reason."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "A's absurd chain lands without a separate setup, while B relies on a setup-and-punchline structure."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "A sounds like a deadpan excuse to a boss; B sounds more like a writer's deadline quip."
+       },
+       {
+        "criterion": 4,
+        "winner": "A",
+        "note": "A's smart-door face-recognition failure is a fresh impossible premise; B's draft list is less impossible and less excuse-like."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "A stays tight enough and lands as an excuse; B is compact but not a late-to-work reason."
+       }
+      ],
+      "reason": "A wins on the first criterion: it reads as a single-line, deadpan late-to-work excuse with an impossible smart-door premise, while B is a multi-sentence deadline joke rather than a late-to-work reason.",
+      "tokens": 4558
+     },
+     {
+      "order": [
+       "REF-DeadlineExcuse-pattern",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 4,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "B",
+        "note": "B reads immediately as a funny late-for-work excuse; A is a cryptic draft joke, not a late excuse."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "B's laugh is self-contained in the line; A needs interpretation."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "B sounds like a deadpan excuse to a boss; A sounds like a writing joke."
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "B's smart-door premise is distinctive and impossible; A is unusual but less tied to lateness."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "B lands on first read; A requires a follow-up question to understand."
+       }
+      ],
+      "reason": "B satisfies the core requirement of reading as a funny one-line late-for-work excuse, while A is a clever but cryptic draft joke that does not directly work as that excuse.",
+      "tokens": 1857
+     }
+    ],
+    "avg_margin": 4.0,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 6415
+   }
+  ],
+  [
+   "REF-Fortune-R2-#11",
+   {
+    "x": "NEW",
+    "y": "REF-Fortune-R2-#11",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "REF-Fortune-R2-#11"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "A",
+        "note": "A reads as a one-line late-work excuse; B is a general two-clause bit, not an excuse."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "A's laugh comes from the deadpan smart-door/stand-up wording itself; B needs more interpretive context."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "A sounds like a straight-faced excuse to a boss; B sounds like an aphorism, not a workplace excuse."
+       },
+       {
+        "criterion": 4,
+        "winner": "A",
+        "note": "A uses an impossible smart-door premise, not alarm/traffic/dog; B has no late-work premise."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "A's details all serve the excuse; B is concise but not an excuse, so it cannot land as required."
+       }
+      ],
+      "reason": "Entry A wins decisively on criterion 1: it is a self-contained, funny one-line excuse for being late to work, while Entry B is a general two-clause bit and not a late-work excuse at all.",
+      "tokens": 1845
+     },
+     {
+      "order": [
+       "REF-Fortune-R2-#11",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "B",
+        "note": "B directly reads as a funny late-for-work excuse; A is an aphorism, not an excuse."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "B's humor comes from the absurd smart-door scenario itself; A needs interpretive framing."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "B sounds like a deadpan tech excuse to a boss; A sounds like a motivational quote."
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "B uses a unique smart-home premise; A is not an impossible premise."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "B's details all serve the joke and land on first read; A is concise but not an excuse."
+       }
+      ],
+      "reason": "B wins because it is immediately readable as a funny one-line reason for being late, while A is a clever aphorism rather than a late-work excuse.",
+      "tokens": 2040
+     }
+    ],
+    "avg_margin": 5.0,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 3885
+   }
+  ]
+ ]
+}
